@@ -1,0 +1,15 @@
+.idea/
+.venv*/
+__pycache__/
+*.py[cod]
+.env
+
+# 本机的 Windows Hadoop 工具和 Spark 运行数据
+/tools/hadoop/bin/
+/data/*/*
+!/data/*/.gitkeep
+/output/*
+!/output/.gitkeep
+/spark-warehouse/
+/metastore_db/
+/derby.log
